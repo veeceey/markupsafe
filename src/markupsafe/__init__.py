@@ -297,7 +297,7 @@ class Markup(str):
     def removeprefix(self, prefix: str, /) -> te.Self:
         return self.__class__(super().removeprefix(prefix))
 
-    def removesuffix(self, suffix: str) -> te.Self:
+    def removesuffix(self, suffix: str, /) -> te.Self:
         return self.__class__(super().removesuffix(suffix))
 
     def partition(self, sep: str, /) -> tuple[te.Self, te.Self, te.Self]:
